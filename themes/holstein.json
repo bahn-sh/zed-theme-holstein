@@ -1,0 +1,128 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Holstein",
+  "author": "bahn.sh",
+  "themes": [
+    {
+      "name": "Holstein",
+      "appearance": "dark",
+      "style": {
+        "background.appearance": "opaque",
+
+        "background": "#0f1720",
+        "surface.background": "#121c27",
+        "elevated_surface.background": "#182534",
+
+        "border": "#2a3a4a",
+        "border.focused": "#4fb3d8",
+        "border.selected": "#2f6f8f",
+
+        "text": "#e6edf3",
+        "text.muted": "#9fb3c8",
+        "text.accent": "#4fb3d8",
+
+        "element.background": "#1e3a4a",
+        "element.hover": "#24485e",
+        "element.selected": "#2f6f8f",
+
+        "status_bar.background": "#121c27",
+        "title_bar.background": "#182534",
+        "toolbar.background": "#121c27",
+
+        "tab_bar.background": "#0f1720",
+        "tab.inactive_background": "#121c27",
+        "tab.active_background": "#182534",
+
+        "panel.background": "#121c27",
+        "panel.focused_border": "#4fb3d8",
+
+        "scrollbar.thumb.background": "#35556b",
+        "scrollbar.thumb.hover_background": "#4fb3d8",
+
+        "editor.background": "#0f1720",
+        "editor.foreground": "#e6edf3",
+        "editor.gutter.background": "#0f1720",
+        "editor.line_number": "#6f8fa6",
+        "editor.active_line_number": "#4fb3d8",
+        "editor.active_line.background": "#1a2a38",
+
+        "editor.wrap_guide": "#223344",
+
+        "terminal.background": "#0f1720",
+        "terminal.foreground": "#e6edf3",
+
+        "link_text.hover": "#6fd1ff",
+
+        "warning": "#e6b450",
+        "error": "#e05f65",
+        "info": "#4fb3d8",
+        "created": "#6fbf8f",
+        "modified": "#4fb3d8",
+        "deleted": "#e05f65",
+
+        "players": [
+          {
+            "cursor": "#e6edf3",
+            "selection": "#4fb3d844"
+          }
+        ],
+
+        "syntax": {
+          "comment": {
+            "font_style": "italic",
+            "color": "#6f8fa6"
+          },
+
+          "keyword": {
+            "font_style": "italic",
+            "color": "#4fb3d8"
+          },
+
+          "function": {
+            "color": "#8fd3e8"
+          },
+
+          "type": {
+            "color": "#8fd3e8"
+          },
+
+          "variable": {
+            "color": "#e6edf3"
+          },
+
+          "number": {
+            "color": "#e6b450"
+          },
+
+          "boolean": {
+            "color": "#e6b450"
+          },
+
+          "string": {
+            "color": "#9fe0b5"
+          },
+
+          "string.escape": {
+            "color": "#6fbf8f"
+          },
+
+          "operator": {
+            "color": "#6fd1ff"
+          },
+
+          "punctuation": {
+            "color": "#8aa4b8"
+          },
+
+          "tag": {
+            "color": "#4fb3d8"
+          },
+
+          "attribute": {
+            "color": "#9fb3c8"
+          }
+        }
+      }
+    }
+  ]
+}

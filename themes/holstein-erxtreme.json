@@ -1,0 +1,120 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Holstein erxTreme",
+  "author": "bahn.sh",
+  "themes": [
+    {
+      "name": "Holstein erxTreme",
+      "appearance": "dark",
+      "style": {
+        "background.appearance": "opaque",
+
+        "background": "#001e49",
+        "surface.background": "#001e49",
+        "elevated_surface.background": "#001e49",
+
+        "border": "#008188",
+        "border.focused": "#d9328a",
+        "border.selected": "#008188",
+
+        "text": "#ffffff",
+        "text.muted": "#ffffff",
+        "text.accent": "#008188",
+
+        "element.background": "#001e49",
+        "element.hover": "#008188",
+        "element.selected": "#008188",
+
+        "status_bar.background": "#001e49",
+        "title_bar.background": "#001e49",
+        "toolbar.background": "#001e49",
+
+        "tab_bar.background": "#001e49",
+        "tab.inactive_background": "#001e49",
+        "tab.active_background": "#001e49",
+
+        "panel.background": "#001e49",
+        "panel.focused_border": "#d9328a",
+
+        "scrollbar.thumb.background": "#008188",
+        "scrollbar.thumb.hover_background": "#d9328a",
+
+        "editor.background": "#001e49",
+        "editor.foreground": "#ffffff",
+        "editor.gutter.background": "#001e49",
+        "editor.line_number": "#008188",
+        "editor.active_line_number": "#d9328a",
+        "editor.active_line.background": "#008188",
+
+        "terminal.background": "#001e49",
+        "terminal.foreground": "#ffffff",
+
+        "warning": "#d9328a",
+        "error": "#d9328a",
+        "info": "#008188",
+        "created": "#008188",
+        "modified": "#008188",
+        "deleted": "#d9328a",
+
+        "players": [
+          {
+            "cursor": "#ffffff",
+            "selection": "#008188"
+          }
+        ],
+
+        "syntax": {
+          "comment": {
+            "font_style": "italic",
+            "color": "#008188"
+          },
+
+          "keyword": {
+            "font_style": "italic",
+            "color": "#d9328a"
+          },
+
+          "function": {
+            "color": "#ffffff"
+          },
+
+          "type": {
+            "color": "#008188"
+          },
+
+          "variable": {
+            "color": "#ffffff"
+          },
+
+          "number": {
+            "color": "#d9328a"
+          },
+
+          "boolean": {
+            "color": "#d9328a"
+          },
+
+          "string": {
+            "color": "#008188"
+          },
+
+          "operator": {
+            "color": "#ffffff"
+          },
+
+          "punctuation": {
+            "color": "#ffffff"
+          },
+
+          "tag": {
+            "color": "#d9328a"
+          },
+
+          "attribute": {
+            "color": "#008188"
+          }
+        }
+      }
+    }
+  ]
+}

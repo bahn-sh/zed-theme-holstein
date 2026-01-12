@@ -1,0 +1,7 @@
+id = "holstein"
+name = "Holstein Themes"
+version = "1.0.0"
+schema_version = 1
+authors = ["bahn.sh <info@bahn.sh>"]
+description = "Themen basierend auf dem NAH.SH design"
+repository = "https://github.com/Al-Pharaday/zed-theme-railgun"
